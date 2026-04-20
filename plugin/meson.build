@@ -13,7 +13,7 @@ applet_cputemp_sources = [
 applet_cputemp_deps = [
     dependency('gtk+-3.0', version: '>= 3.24.0'),
     dependency('libpeas-2', version: '>= 1.99.0'),
-    dependency('budgie-2.0', version: '>= 3')
+    dependency('budgie-3.0', version: '>= 4')
 ]
 
 shared_library(
